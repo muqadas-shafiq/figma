@@ -63,7 +63,6 @@ const Navbar = () => {
     {["Home", "Shop", "About", "Contact"].map((item) => (
       <li
         key={item}
-        className="text-gray-700 hover:text-black border-b pb-2"
       >
         {item}
       </li>
