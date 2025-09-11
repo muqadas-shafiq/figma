@@ -2,6 +2,8 @@ import React from 'react'
 import Navbar from './Components/Navbar'
 import Home from './Components/Home'
 import Products from './Components/Products'
+import Arivals from './Components/Arivals'
+import Footer from './Components/Footer'
 
 const App = () => {
   return (
@@ -9,6 +11,8 @@ const App = () => {
       <Navbar/>
       <Home/>
       <Products/>
+      <Arivals/>
+      <Footer/>
     </div>
   )
 }

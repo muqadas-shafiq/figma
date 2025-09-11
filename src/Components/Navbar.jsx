@@ -12,7 +12,7 @@ const Navbar = () => {
     <nav className="w-full bg-white py-4 px-6 shadow-md">
       <div className="flex items-center justify-between">
       
-        <div className="text-xl font-bold text-gray-800">Exclusive</div>
+        <p className="text-xl font-bold text-gray-800">Exclusive</p>
 
         {/*Links */}
         <ul className="hidden md:flex space-x-10">
