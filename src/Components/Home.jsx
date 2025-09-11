@@ -43,13 +43,7 @@ const Home = () => {
 </div>
 </div>
 {/* section 3 */}
-  <div className="w-full sm:w-[98%] mt-30 mx-auto ">
-  <img
-    src={image}
-    alt="Hero"
-    className="w-full object-cover"
-  />
-</div>
+  
 <div className='flex justify-center my-10'>
     <button className="bg-red-500 text-white rounded-md px-4 py-2">
   View All Products
