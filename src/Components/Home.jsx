@@ -1,7 +1,6 @@
 import React from 'react';
 import { IoIosArrowForward } from "react-icons/io";
 import heroSection from '../assets/hero-section.png';
-import image from '../assets/image-two.png'
 
 const Home = () => {
   const categories = [

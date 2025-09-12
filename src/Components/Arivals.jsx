@@ -1,5 +1,4 @@
 import React from 'react'
-import arivals from '../assets/image-six.png'
 import { PiVan } from "react-icons/pi";
 import { RiVerifiedBadgeLine } from "react-icons/ri";
 import { CiHeadphones } from "react-icons/ci";
